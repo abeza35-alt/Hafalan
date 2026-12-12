@@ -350,6 +350,23 @@ nav button.on{background:linear-gradient(180deg,#ffec8a,#ffb52a);box-shadow:0 4p
 .dbtn{display:flex;flex-wrap:wrap;gap:2px;margin-top:6px}
 .dbtn .btn{min-height:40px;padding:8px 14px;font-size:.9em}
 
+
+/* ---------- 10d. Stiker, kemajuan juz, pop-up stiker baru ---------- */
+.stk{width:84px;height:84px;margin:6px auto;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;text-shadow:0 2px 0 rgba(0,0,0,.3);border:4px solid #fff;background:radial-gradient(circle at 35% 28%,#fff 0 8%,hsl(var(--h) 100% 80%) 20%,hsl(var(--h) 80% 55%) 65%,hsl(var(--h) 70% 38%) 100%);box-shadow:0 6px 0 hsl(var(--h) 70% 28%),0 12px 16px -6px rgba(0,0,0,.35)}
+.stk b{font-size:1.5em;line-height:1}
+.stk small{font-size:.6em;max-width:88%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stk.lk{background:radial-gradient(circle,#eef3f8,#c3ced9);box-shadow:0 6px 0 #8c9aaa;color:#7a8799;text-shadow:none}
+.stkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:4px}
+.stkgrid .stk{width:68px;height:68px;margin:0 auto}
+.stkgrid .stk b{font-size:1.2em}
+.jbar{display:grid;grid-template-columns:52px 1fr 42px;align-items:center;gap:8px;margin:6px 0;font-size:.9em}
+.jbar .bar{height:14px}
+.stkpop{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(7,50,90,.45)}
+.stkcard{max-width:320px;padding:20px;text-align:center;background:linear-gradient(180deg,#fff,#fff7d6);border:4px solid #fff;border-radius:32px;box-shadow:0 10px 0 #c99a3e,0 24px 40px -12px rgba(0,0,0,.5);animation:pg .5s both}
+.stkcard .stk{width:110px;height:110px;margin:4px auto}
+.stkcard .stk b{font-size:2.2em}
+.stkcard .stk small{font-size:.75em}
+
 /* ---------- 11. Daftar surah ---------- */
 .sr{display:flex;align-items:center;gap:12px;padding:14px 16px;cursor:pointer;transition:transform .12s,box-shadow .12s}
 .sr>b{

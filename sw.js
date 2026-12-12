@@ -1,13 +1,14 @@
 // AL-QURAN PLAY — service worker (v2.0.0)
 // Hanya menyimpan "kulit" aplikasi (HTML, CSS, gambar, ikon, font).
 // Data Qur'an tetap di IndexedDB; permintaan API dan audio tidak pernah di-cache di sini.
-const C='aqp-shell-v5';const AC='aqp-audio-v1';
+const C='aqp-shell-v6';const AC='aqp-audio-v1';
 const SHELL=[
   './','index.html','manifest.webmanifest',
   'assets/css/style.css','assets/hero.jpg',
   'icon.svg','icon-192.png','icon-512.png','icon-maskable-512.png',
   'assets/art/hills.svg','assets/art/cloud.svg','assets/art/geo.svg',
   'assets/art/rayyan.png','assets/art/aisyah.png','assets/art/nur.png',
+  'assets/art/poses/nur-cheer.png','assets/art/poses/rayyan-encourage.png','assets/art/poses/aisyah-clap.png','assets/art/poses/rayyan-point.png',
   'assets/art/badge-book.svg','assets/art/badge-juz.svg','assets/art/badge-star.svg',
   'assets/art/badge-shield.svg','assets/art/badge-crown.svg',
   'assets/art/icons/home.svg','assets/art/icons/map.svg','assets/art/icons/surahs.svg','assets/art/icons/mur.svg',

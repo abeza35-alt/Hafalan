@@ -64,3 +64,13 @@ Catatan: service worker, PIN, dan rekaman suara hanya berjalan di HTTPS atau loc
 - **Lisensi konten**: teks dan audio Qur'an mengikuti ketentuan Quran.com dan Al Quran Cloud. Untuk produksi, daftar akses ke LPMQ Kemenag dan gunakan audio berlisensi (lihat halaman Sumber di aplikasi).
 - **Kebijakan privasi**: halaman Privasi adalah contoh dasar. Tinjau dengan ahli hukum, termasuk UU PDP Indonesia.
 - **Ilustrasi**: karakter utama memakai render 3D dari `hero.jpg`. Ikon, medali, dan latar adalah SVG bergaya 3D. Untuk ilustrasi karakter dan lingkungan yang lebih banyak dengan kualitas film animasi, perlu aset render 3D tambahan.
+
+## Pembaruan terbaru (poin 3)
+
+- **Menu segera hadir**: menu Admin dan Akun disembunyikan dari navigasi bawah. Menu Atur tetap menjelaskan bahwa dashboard admin dan sinkronisasi cloud akan hadir nanti.
+- **Stiker koleksi**: setiap surah yang selesai memberi satu stiker. Stiker baru memunculkan pop-up animasi di layar.
+- **Kemajuan di profil**: bar progres per juz dan grid koleksi stiker (x/114).
+- **Unduhan offline per juz**: setiap juz memiliki tombol unduh di halaman Jalur atau halaman juz. Aplikasi memeriksa ruang penyimpanan sebelum mengunduh. Juz 30 tersedia sebagai contoh; pola yang sama dipakai untuk juz lain.
+- **Folder pose**: `assets/art/poses/` berisi pose karakter. Lihat `docs/brief-karakter-3d.md` untuk brief render baru.
+
+Catatan pengujian: unduhan audio dari server Quran dan pemutaran offline di HP asli belum diuji dari lingkungan pengembangan. Lakukan uji di perangkat Android sebelum rilis.
