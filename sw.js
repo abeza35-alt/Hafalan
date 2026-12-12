@@ -1,7 +1,7 @@
 // AL-QURAN PLAY — service worker (v2.0.0)
 // Hanya menyimpan "kulit" aplikasi (HTML, CSS, gambar, ikon, font).
 // Data Qur'an tetap di IndexedDB; permintaan API dan audio tidak pernah di-cache di sini.
-const C='aqp-shell-v6';const AC='aqp-audio-v1';
+const C='aqp-shell-v7';const AC='aqp-audio-v1';
 const SHELL=[
   './','index.html','manifest.webmanifest',
   'assets/css/style.css','assets/hero.jpg',
