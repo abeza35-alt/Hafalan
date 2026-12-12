@@ -15,7 +15,7 @@ const idbSet=(k,v)=>db.then(d=>{if(d)d.transaction('c','readwrite').objectStore(
 let S=JSON.parse(localStorage.getItem('aqp')||'null')||{ps:[],cur:null,set:{rep:1,fs:1},errs:[]},CH=[],JZ=[],G={},view='home';
 const save=()=>{try{localStorage.setItem('aqp',JSON.stringify(S))}catch(e){}};
 const P=()=>S.ps.find(p=>p.id===S.cur);
-const AV=['👦🏻','🧕🏻','⭐'];const AVI={'👦🏻':'assets/art/rayyan.png','🧕🏻':'assets/art/aisyah.png','⭐':'assets/art/nur.png'};const avh=(a,c='')=>AVI[a]?`<img class="${c}" src="${AVI[a]}" alt="">`:E(a||'🌙');
+const AV=['👦🏻','🧕🏻','⭐'];const AVI={'👦🏻':'assets/art/rayyan.png','🧕🏻':'assets/art/aisyah.png','⭐':'assets/art/nur.webp'};const avh=(a,c='')=>AVI[a]?`<img class="${c}" src="${AVI[a]}" alt="">`:E(a||'🌙');
 const MSG=['MasyaAllah, hebat! Kamu berhasil.','Yuk, kita murojaah satu ayat lagi!','Jangan menyerah. Belajar sedikit demi sedikit juga kemajuan.','Bismillah, ayo mulai petualangan!'];
 const say=()=>MSG[Math.random()*MSG.length|0];
 const JNAME=n=>['Alif Lam Mim','Sayaqul','Tilkal Rusul','Lan Tanalu','Wal Muhsanat','La Yuhibbullah','Wa Idza Samiu','Wa Lau Annana','Qalal Mala-u','Wa A\'lamu','Ya\'taziruna','Wa Ma Min Dabbah','Wa Ma Ubarri-u','Rubama','Subhanalladzi','Qal Alam','Iqtaraba','Qad Aflaha','Wa Qalalladzina','Amman Khalaqa','Utlu Ma Uhiya','Wa Man Yaqnut','Wa Mali','Faman Azhlamu','Ilaihi Yuraddu','Haa Miim','Qala Fama Khatbukum','Qad Sami\'allah','Tabarakalladzi','\'Amma'][n-1];
@@ -31,7 +31,7 @@ function render(){head();const p=P();if(!p&&view!=='prof'&&view!=='guide'&&view!
 const jzSurahs=n=>{const j=JZ.find(x=>x.juz_number===n);return j?Object.keys(j.verse_mapping).map(Number):[]};
 const jzState=n=>{const s=jzSurahs(n),p=P().played||[],d=s.filter(x=>p.includes(x)).length;return !d?'':d===s.length&&s.length?'d':'s'};
 const nm=n=>CH.find(c=>c.id===n)||{name_simple:'Surah '+n,translated_name:{name:''},verses_count:0,name_arabic:''};
-const NUR='<img class="nur" src="assets/art/nur.png" alt="Haura, bintang pemandu">';
+const NUR='<img class="nur" src="assets/art/nur.webp" alt="Haura, bintang pemandu">';
 const V={
 home(){const p=P(),pl=p.played||[],vs=Object.keys(p.v||{}).length;
 const tg=p.target||5,dn=p.td&&p.td.d===today()?p.td.n:0,stk=p.last===today()||p.last===ld(Date.now()-864e5)?p.streak:0,wkn=wk(p),fam=S.ps.reduce((a,x)=>a+wk(x),0),famT=S.ps.reduce((a,x)=>a+(x.target||5)*5,0),jzn=[...Array(30)].filter((_,i)=>jzState(i+1)).length;
@@ -116,7 +116,7 @@ const fb=t=>$('fb').innerHTML=`<div class="bubble">⭐ ${t}</div>`;
 function chk(){if(G.done)return;if(G.pl.length<G.seq.length)return fb('Susun semua potongan dulu ya.');const ok=G.pl.every((x,i)=>x===i);fin(ok);[...$('dr').children].forEach((c,i)=>c.classList.add(G.pl[i]===i?'ok':'no'))}
 function ans(j){if(G.done)return;const ok=G.opts[j]===G.corr;$('o'+j).style.background=ok?'#c9f7d8':'#ffd9d9';fin(ok,G.corr.k||'')}
 function fin(ok,ref){G.done=1;const wasD=surahDone(P(),G.s);const p=P(),k=G.v.k,x=p.v[k]=p.v[k]||{p:0,r:0,c:0};let s=0;const D=864e5,bx=[0,1,2,4,8,16];if(ok){if(x.p>0)x.r++;x.p++;s=G.lv;p.stars+=s;if(!p.played.includes(G.s))p.played.push(G.s);x.b=Math.min((x.b||0)+1,5)}else{x.m=(x.m||0)+1;x.b=1}x.due=Date.now()+(ok?bx[x.b]*D:6e5);G.note=adapt(ok)+dayStep(ok);
-p.hist.push({at:Date.now(),g:G.g,l:G.lv,k,ok});if(p.hist.length>500)p.hist.shift();save();head();
+p.hist.push({at:Date.now(),g:G.g,l:G.lv,k,ok});if(ok){const dk=dk0();p.log=p.log||{};p.log[dk]=(p.log[dk]||0)+1}if(p.hist.length>500)p.hist.shift();save();head();
 if(ok&&!wasD&&surahDone(p,G.s))setTimeout(()=>stikerPop(G.s),700);
 $('fb').innerHTML=`<div class="rx">${ok?'<img class="rc rc-bounce" src="assets/art/poses/nur-cheer.png" alt="Haura bersorak">':'<img class="rc rc-wave" src="assets/art/poses/rayyan-encourage.png" alt="Rayyan menyemangati">'}<div class="bubble">${ok?`🎉 MasyaAllah, benar! +${s}⭐ (QS ${k}${ref?' → '+ref:''})`:'Belum tepat, tidak apa-apa. Coba lagi dengan tenang ya 🌱 (QS '+k+')'}</div></div>${G.note?`<div class="bubble">${G.note}</div>`:''}<br><button class="btn o" onclick="next()">Lanjut ➜</button>`;snd(ok);if(ok)burst()}
 function burst(){const d=document.createElement('div');d.className='cf np';let h='<div class="cfs">⭐</div>';for(let i=0;i<24;i++)h+=`<i style="left:${Math.random()*100}%;background:${['#ffe58a','#7ed3f7','#2bc4b4','#ff9f43','#cfc1ff'][i%5]};animation-delay:${Math.random()*.4}s"></i>`;d.innerHTML=h;document.body.append(d);setTimeout(()=>d.remove(),1800)}
@@ -132,10 +132,15 @@ const juzDone=(p,n)=>{const j=JZ.find(x=>x.juz_number===n);if(!j)return 0;let c=
 const surahDone=(p,s)=>{const t=nm(s).verses_count;if(!t||!p)return false;for(let i=1;i<=t;i++)if(!((p.v[s+':'+i]||{}).p>0))return false;return true};
 const stiker=(s,lk)=>`<div class="stk${lk?' lk':''}" style="--h:${(s*53)%360}"><b>${s}</b><small>${E(nm(s).name_simple)}</small></div>`;
 function stikerPop(s){const d=document.createElement('div');d.className='stkpop np';d.innerHTML=`<div class="stkcard"><img class="rc rc-bounce" src="assets/art/poses/nur-cheer.png" alt="Haura"><h3>Stiker baru!</h3>${stiker(s)}<p>Surah ${E(nm(s).name_simple)} selesai. MasyaAllah!</p><button class="btn o" onclick="this.closest('.stkpop').remove()">Lanjut ➜</button></div>`;d.onclick=e=>{if(e.target===d)d.remove()};document.body.append(d);burst()}
+function dk0(d=new Date()){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function hariStat(p){const L=p.log||{};const today=dk0();let streak=0,d=new Date();if(!L[today])d.setDate(d.getDate()-1);while((L[dk0(d)]||0)>0){streak++;d.setDate(d.getDate()-1)}let week=0;for(let i=0;i<7;i++){const x=new Date();x.setDate(x.getDate()-i);week+=L[dk0(x)]||0}return{today:L[today]||0,streak,week}}
+function stTile(ico,num,lbl,pc){return `<div class="st-tile"><div class="st-ico">${ico}</div><div class="st-num">${num}</div><div class="st-lbl">${lbl}</div>${pc===undefined?'':`<div class="bar"><div style="width:${pc}%"></div></div>`}</div>`}
 function progressView(p){
   const got=[...Array(114)].filter((_,i)=>surahDone(p,i+1)).length;
+  const h=hariStat(p),juzOk=[...Array(30)].filter((_,i)=>{const n=i+1,t=juzTotal(n);return t&&juzDone(p,n)>=t}).length,ayat=Object.values(p.v||{}).filter(x=>x.p>0).length;
+  const stats=`<div class="st-panel"><h3>📊 Hari ini &amp; minggu ini</h3><div class="st-grid">${stTile('🎯',Math.min(h.today,5)+'/5','Jawaban benar hari ini',Math.min(100,Math.round(h.today/5*100)))}${stTile('🔥',h.streak,'Hari streak')}${stTile('📅',Math.min(h.week,25)+'/25','Target mingguan',Math.min(100,Math.round(h.week/25*100)))}${stTile('🏷️',got+'/114','Stiker terkumpul')}</div></div><div class="st-panel"><h3>🌱 Perkembangan</h3><div class="st-grid">${stTile('🗺️',juzOk+'/30','Juz dipelajari')}${stTile('📖',got+'/114','Surah selesai')}${stTile('✍️',ayat,'Ayat dilatih')}</div></div>`;
   const jb=JZ.length?`<div class="card"><b>📈 Kemajuan per juz</b>${[...Array(30)].map((_,i)=>{const n=i+1,t=juzTotal(n),d=juzDone(p,n),pc=t?Math.round(d/t*100):0;return `<div class="jbar"><span>Juz ${n}</span><div class="bar"><div style="width:${pc}%"></div></div><small>${pc}%</small></div>`}).join('')}</div>`:'';
-  return `${jb}<div class="card"><b>🏷️ Koleksi stiker ${got}/114</b><p class="sm">Dapatkan stiker dengan menyelesaikan satu surah.</p><div class="stkgrid">${[...Array(114)].map((_,i)=>stiker(i+1,!surahDone(p,i+1))).join('')}</div></div>`}
+  return `${stats}${jb}<div class="card"><b>🏷️ Koleksi stiker ${got}/114</b><p class="sm">Dapatkan stiker dengan menyelesaikan satu surah.</p><div class="stkgrid">${[...Array(114)].map((_,i)=>stiker(i+1,!surahDone(p,i+1))).join('')}</div></div>`}
 function juzDL(n){if(!JZ.length)return '<p class="sm">Data juz belum termuat. Sambungkan internet sekali untuk memuatnya.</p>';const cnt=juzTotal(n),mb=Math.max(1,Math.ceil(cnt*0.025));return `<div class="card jalur"><b>📥 Unduh offline Juz ${n}</b><p class="sm">${cnt} ayat · perkiraan ±${mb} MB audio. Setelah diunduh, audio bisa diputar tanpa internet.</p><button class="btn b" id="dlbtn-${n}" onclick="dlJuz(${n})">${isOff(n)?'✅ Tersimpan offline':'📥 Unduh offline'}</button><div class="bar" id="dlbar-${n}" style="display:none"><div id="dlfill-${n}" style="width:0%"></div></div><p class="sm" id="dlmsg-${n}"></p></div>`}
 async function dlJuz(n){const b=$('dlbtn-'+n),bar=$('dlbar-'+n),f=$('dlfill-'+n),m=$('dlmsg-'+n);if(!JZ.length){m.textContent='Daftar juz belum termuat. Sambungkan internet, lalu buka aplikasi sekali.';return}
   const need=juzTotal(n)*0.025;let free=Infinity;try{if(navigator.storage&&navigator.storage.estimate){const e=await navigator.storage.estimate();free=(e.quota||0)-(e.usage||0)}}catch(e){}
