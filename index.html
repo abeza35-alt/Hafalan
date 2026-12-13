@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AL-QURAN PLAY · Belajar Islami Anak</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#22c4a6"><meta name="description" content="AL-QURAN PLAY: aplikasi belajar Al-Qur'an dan doa harian untuk anak, dibuat oleh AGUNG SURYA PERMADI."><link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon-192.png">
 <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css"></head><body>
+<link rel="stylesheet" href="assets/css/style.css?v=16"></head><body>
 <div id="splash" class="splash" role="dialog" aria-label="Pembuka AL-QURAN PLAY">
   <span class="sp-spark" style="left:12%;top:16%;animation-delay:0s"></span>
   <span class="sp-spark" style="left:80%;top:12%;animation-delay:.6s"></span>
@@ -32,7 +32,7 @@ const MSG=['MasyaAllah, hebat! Kamu berhasil.','Yuk, kita murojaah satu ayat lag
 const say=()=>MSG[Math.random()*MSG.length|0];
 const JNAME=n=>['Alif Lam Mim','Sayaqul','Tilkal Rusul','Lan Tanalu','Wal Muhsanat','La Yuhibbullah','Wa Idza Samiu','Wa Lau Annana','Qalal Mala-u','Wa A\'lamu','Ya\'taziruna','Wa Ma Min Dabbah','Wa Ma Ubarri-u','Rubama','Subhanalladzi','Qal Alam','Iqtaraba','Qad Aflaha','Wa Qalalladzina','Amman Khalaqa','Utlu Ma Uhiya','Wa Man Yaqnut','Wa Mali','Faman Azhlamu','Ilaihi Yuraddu','Haa Miim','Qala Fama Khatbukum','Qad Sami\'allah','Tabarakalladzi','\'Amma'][n-1];
 const NAV_SOON=['adm','acc'];
-const nav=[['home','🏠','Beranda'],['map','🗺️','30 Juz'],['surahs','📖','Surah'],['doa','🤲','Doa'],['mur','🔁','Murojaah'],['stars','🏆','Bintang'],['cert','📜','Sertifikat'],['prof','👧','Profil'],['par','👪','Orang Tua'],['src','🔍','Sumber'],['guide','❓','Panduan'],['adm','🛠️','Admin'],['acc','☁️','Akun'],['priv','🔒','Privasi'],['set','⚙️','Atur']];
+const nav=[['home','🏠','Beranda'],['khusus','🕌','Khusus'],['map','🗺️','30 Juz'],['surahs','📖','Surah'],['doa','🤲','Doa'],['mur','🔁','Murojaah'],['stars','🏆','Bintang'],['cert','📜','Sertifikat'],['prof','👧','Profil'],['par','👪','Orang Tua'],['src','🔍','Sumber'],['guide','❓','Panduan'],['adm','🛠️','Admin'],['acc','☁️','Akun'],['priv','🔒','Privasi'],['set','⚙️','Atur']];
 $('nav').innerHTML=nav.filter(n=>!NAV_SOON.includes(n[0])).map(n=>`<button data-v="${n[0]}" onclick="go('${n[0]}')"><span><img src="assets/art/icons/${n[0]}.svg" alt=""></span>${n[2]}</button>`).join('');
 function go(v,x){view=v;G.x=x;render();scrollTo(0,0)}
 function head(){document.body.dataset.v=view;document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===view));document.body.classList.toggle('lite',S.set.lite===1);const p=P();$('hav').innerHTML=avh(p?p.av:'');$('hn').textContent=p?'Halo, '+p.name+'!':'AL-QURAN PLAY';$('hst').textContent='⭐'+(p?p.stars:0);document.body.style.fontSize=[16,18,22][S.set.fs]+'px'}
