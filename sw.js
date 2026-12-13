@@ -1,13 +1,13 @@
 // AL-QURAN PLAY — service worker (v2.0.0)
 // Hanya menyimpan "kulit" aplikasi (HTML, CSS, gambar, ikon, font).
 // Data Qur'an tetap di IndexedDB; permintaan API dan audio tidak pernah di-cache di sini.
-const C='aqp-shell-v12';const AC='aqp-audio-v1';
+const C='aqp-shell-v15';const AC='aqp-audio-v1';
 const SHELL=[
   './','index.html','manifest.webmanifest',
   'assets/css/style.css','assets/hero.webp',
   'icon.svg','icon-192.png','icon-512.png','icon-maskable-512.png',
   'assets/art/hills.svg','assets/art/cloud.svg','assets/art/geo.svg',
-  'assets/art/rayyan.webp','assets/art/aisyah.webp','assets/art/nur.webp','assets/art/header.webp','assets/art/btn-profil.webp',
+  'assets/art/rayyan.webp','assets/art/aisyah.webp','assets/art/nur.webp','assets/art/header.webp','assets/art/splash-p.webp','assets/art/bg-p.webp','assets/art/bg-l.webp','assets/art/bg-p-s.webp','assets/art/bg-l-s.webp','assets/art/khusus.webp','assets/art/splash-l.webp','assets/art/btn-profil.webp',
   'assets/art/poses/nur-cheer.png','assets/art/poses/rayyan-encourage.png','assets/art/poses/aisyah-clap.png','assets/art/poses/rayyan-point.png',
   'assets/art/badge-book.svg','assets/art/badge-juz.svg','assets/art/badge-star.svg',
   'assets/art/badge-shield.svg','assets/art/badge-crown.svg',
