@@ -1,0 +1,314 @@
+{
+  "tahap1": [
+    {
+      "t": "t1",
+      "q": "Yuk hitung! Ada berapa jumlah Rukun Islam?",
+      "o": [
+        "3",
+        "5",
+        "6"
+      ],
+      "a": 1,
+      "pujian": "Pintar! Rukun Islam ada lima.",
+      "jelas": "Rukun Islam ada lima: syahadat, shalat, zakat, puasa Ramadan, dan haji bagi yang mampu."
+    },
+    {
+      "t": "t1",
+      "q": "Kalau Rukun Iman, ada berapa jumlahnya ya?",
+      "o": [
+        "4",
+        "5",
+        "6"
+      ],
+      "a": 2,
+      "pujian": "Hebat! Rukun Iman ada enam.",
+      "jelas": "Rukun Iman ada enam: iman kepada Allah, malaikat, kitab, rasul, hari akhir, dan qada-qadar."
+    },
+    {
+      "t": "t1",
+      "q": "Mana pasangan angka yang benar?",
+      "o": [
+        "Rukun Iman = 5, Rukun Islam = 6",
+        "Rukun Iman = 6, Rukun Islam = 5",
+        "Rukun Iman = 4, Rukun Islam = 6"
+      ],
+      "a": 1,
+      "pujian": "Tepat sekali! Iman 6, Islam 5.",
+      "jelas": "Ingat ya: Rukun Iman ada 6, dan Rukun Islam ada 5."
+    },
+    {
+      "t": "t1",
+      "q": "Angka yang menunjukkan jumlah Rukun Islam adalah…",
+      "o": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "a": 1,
+      "pujian": "Mantap! Angkanya lima.",
+      "jelas": "Rukun Islam berjumlah lima, jadi angkanya adalah 5."
+    },
+    {
+      "t": "t1",
+      "q": "Ada berapa rukun iman yang harus kita yakini?",
+      "o": [
+        "5",
+        "6",
+        "7"
+      ],
+      "a": 1,
+      "pujian": "Luar biasa! Ada enam rukun iman.",
+      "jelas": "Ada enam rukun iman yang harus kita yakini bersama-sama."
+    },
+    {
+      "t": "t1",
+      "q": "Jumlah Rukun Islam lebih sedikit atau lebih banyak dari Rukun Iman?",
+      "o": [
+        "Lebih sedikit",
+        "Lebih banyak",
+        "Sama banyak"
+      ],
+      "a": 0,
+      "pujian": "Hebat! Rukun Islam lebih sedikit, yaitu 5.",
+      "jelas": "Rukun Islam 5, sedangkan Rukun Iman 6. Jadi Rukun Islam lebih sedikit."
+    },
+    {
+      "t": "t1",
+      "q": "Berapa selisih antara Rukun Iman dan Rukun Islam?",
+      "o": [
+        "1",
+        "2",
+        "3"
+      ],
+      "a": 0,
+      "pujian": "Pintar! Selisihnya satu.",
+      "jelas": "6 dikurangi 5 hasilnya 1. Jadi selisihnya satu."
+    },
+    {
+      "t": "t1",
+      "q": "Ada berapa rukun iman dan rukun Islam jika dijumlahkan?",
+      "o": [
+        "9",
+        "10",
+        "11"
+      ],
+      "a": 2,
+      "pujian": "Keren! 6 ditambah 5 hasilnya 11.",
+      "jelas": "Rukun Iman 6 ditambah Rukun Islam 5 sama dengan 11."
+    },
+    {
+      "t": "t1",
+      "q": "Rukun Islam yang pertama adalah syahadat. Berapa jumlah rukun Islam semuanya?",
+      "o": [
+        "4",
+        "5",
+        "6"
+      ],
+      "a": 1,
+      "pujian": "Bagus! Semuanya ada lima.",
+      "jelas": "Rukun Islam semuanya ada lima, mulai dari syahadat sampai haji."
+    },
+    {
+      "t": "t1",
+      "q": "Ingat ya! Angka 6 itu jumlah rukun…",
+      "o": [
+        "Islam",
+        "Iman",
+        "Shalat"
+      ],
+      "a": 1,
+      "pujian": "Hebat! Angka 6 untuk Rukun Iman.",
+      "jelas": "Angka 6 adalah jumlah Rukun Iman. Rukun Islam jumlahnya 5."
+    }
+  ],
+  "tahap2": [
+    {
+      "t": "t2",
+      "kategori": "rukun-islam",
+      "teksCerita": "Aisyah bangun pagi, berwudhu, lalu shalat Subuh bersama Ayah dan Ibu. Setelah itu ia bersiap ke sekolah.",
+      "narasiBacakan": "Halo, teman-teman! Dengarkan cerita Aisyah ya. Aisyah bangun pagi, berwudhu, lalu shalat Subuh bersama Ayah dan Ibu. Setelah itu ia bersiap ke sekolah. Menurutmu, shalat termasuk Rukun Islam yang keberapa?",
+      "pertanyaanCerita": "Shalat termasuk Rukun Islam yang keberapa?",
+      "pilihan": [
+        "Pertama",
+        "Kedua",
+        "Ketiga"
+      ],
+      "jawabanBenar": 1,
+      "penjelasanSingkat": "Shalat adalah rukun Islam yang kedua, dan wajib dikerjakan lima kali sehari.",
+      "narasiPenutup": "Hebat sekali! Shalat adalah rukun Islam yang kedua. Mari kita shalat lima waktu setiap hari ya.",
+      "pujian": "Pintar sekali!",
+      "poinBintang": 10
+    },
+    {
+      "t": "t2",
+      "kategori": "rukun-islam",
+      "teksCerita": "Rayyan belajar mengucapkan dua kalimat syahadat bersama Ustadz. Ia berjanji hanya menyembah Allah.",
+      "narasiBacakan": "Halo! Yuk dengarkan cerita Rayyan. Rayyan belajar mengucapkan dua kalimat syahadat bersama Ustadz. Ia berjanji hanya menyembah Allah. Menurutmu, syahadat adalah rukun Islam yang keberapa?",
+      "pertanyaanCerita": "Syahadat adalah rukun Islam yang keberapa?",
+      "pilihan": [
+        "Pertama",
+        "Kedua",
+        "Kelima"
+      ],
+      "jawabanBenar": 0,
+      "penjelasanSingkat": "Syahadat adalah rukun Islam yang pertama.",
+      "narasiPenutup": "Hebat! Syahadat adalah rukun Islam yang pertama. Kita mengakui bahwa tiada Tuhan selain Allah.",
+      "pujian": "Mantap!",
+      "poinBintang": 10
+    },
+    {
+      "t": "t2",
+      "kategori": "rukun-islam",
+      "teksCerita": "Ayah Nur memberikan zakat fitrah sebelum Idul Fitri kepada tetangga yang membutuhkan.",
+      "narasiBacakan": "Dengarkan cerita Nur ya. Ayah Nur memberikan zakat fitrah sebelum Idul Fitri kepada tetangga yang membutuhkan. Menurutmu, zakat termasuk Rukun Islam yang keberapa?",
+      "pertanyaanCerita": "Zakat termasuk Rukun Islam yang keberapa?",
+      "pilihan": [
+        "Kedua",
+        "Ketiga",
+        "Keempat"
+      ],
+      "jawabanBenar": 1,
+      "penjelasanSingkat": "Zakat adalah rukun Islam yang ketiga.",
+      "narasiPenutup": "Luar biasa! Zakat adalah rukun Islam yang ketiga. Zakat membantu sesama yang membutuhkan.",
+      "pujian": "Keren!",
+      "poinBintang": 10
+    },
+    {
+      "t": "t2",
+      "kategori": "rukun-islam",
+      "teksCerita": "Di bulan Ramadan, Rayyan berpuasa dari subuh sampai maghrib. Saat berbuka, ia makan bersama keluarga.",
+      "narasiBacakan": "Yuk dengarkan cerita Rayyan di bulan Ramadan. Rayyan berpuasa dari subuh sampai maghrib. Saat berbuka, ia makan bersama keluarga. Menurutmu, puasa termasuk Rukun Islam yang keberapa?",
+      "pertanyaanCerita": "Puasa termasuk Rukun Islam yang keberapa?",
+      "pilihan": [
+        "Pertama",
+        "Keempat",
+        "Kelima"
+      ],
+      "jawabanBenar": 1,
+      "penjelasanSingkat": "Puasa adalah rukun Islam yang keempat.",
+      "narasiPenutup": "Mantap! Puasa Ramadan adalah rukun Islam yang keempat.",
+      "pujian": "Hebat!",
+      "poinBintang": 10
+    },
+    {
+      "t": "t2",
+      "kategori": "rukun-islam",
+      "teksCerita": "Paman Rayyan sudah mampu, lalu berangkat ke Tanah Suci untuk menunaikan ibadah haji.",
+      "narasiBacakan": "Dengarkan cerita tentang Paman Rayyan. Paman sudah mampu, lalu berangkat ke Tanah Suci untuk menunaikan ibadah haji. Menurutmu, haji termasuk Rukun Islam yang keberapa?",
+      "pertanyaanCerita": "Haji termasuk Rukun Islam yang keberapa?",
+      "pilihan": [
+        "Ketiga",
+        "Keempat",
+        "Kelima"
+      ],
+      "jawabanBenar": 2,
+      "penjelasanSingkat": "Haji adalah rukun Islam yang kelima.",
+      "narasiPenutup": "Tepat sekali! Haji adalah rukun Islam yang kelima, untuk yang mampu.",
+      "pujian": "Keren sekali!",
+      "poinBintang": 10
+    },
+    {
+      "t": "t2",
+      "kategori": "rukun-iman",
+      "teksCerita": "Sebelum tidur, Aisyah berdoa dan yakin Allah selalu melihat dan mendengarnya.",
+      "narasiBacakan": "Halo, Aisyah ingin bercerita! Sebelum tidur, Aisyah berdoa dan yakin Allah selalu melihat dan mendengarnya. Menurutmu, rukun iman yang pertama adalah beriman kepada apa?",
+      "pertanyaanCerita": "Rukun iman yang pertama adalah beriman kepada apa?",
+      "pilihan": [
+        "Allah",
+        "Malaikat",
+        "Kitab"
+      ],
+      "jawabanBenar": 0,
+      "penjelasanSingkat": "Rukun iman pertama adalah beriman kepada Allah.",
+      "narasiPenutup": "Pintar! Kita beriman kepada Allah, Tuhan yang Maha Esa.",
+      "pujian": "Pintar sekali!",
+      "poinBintang": 10
+    },
+    {
+      "t": "t2",
+      "kategori": "rukun-iman",
+      "teksCerita": "Aisyah yakin ada malaikat Raqib dan Atid yang mencatat amal baiknya setiap hari.",
+      "narasiBacakan": "Dengarkan cerita Aisyah ya. Aisyah yakin ada malaikat yang mencatat amal baiknya setiap hari. Menurutmu, siapa malaikat pencatat amal itu?",
+      "pertanyaanCerita": "Siapa malaikat pencatat amal itu?",
+      "pilihan": [
+        "Jibril",
+        "Raqib dan Atid",
+        "Mikail"
+      ],
+      "jawabanBenar": 1,
+      "penjelasanSingkat": "Raqib dan Atid bertugas mencatat amal baik dan buruk.",
+      "narasiPenutup": "Mantap! Raqib dan Atid mencatat amal kita dengan teliti.",
+      "pujian": "Hebat!",
+      "poinBintang": 10
+    },
+    {
+      "t": "t2",
+      "kategori": "rukun-iman",
+      "teksCerita": "Setiap malam Rayyan membaca Al-Qur'an, kitab suci yang diturunkan kepada Nabi Muhammad.",
+      "narasiBacakan": "Yuk dengarkan cerita Rayyan. Setiap malam Rayyan membaca Al-Qur'an, kitab suci yang diturunkan kepada Nabi Muhammad. Menurutmu, kitab suci Nabi Muhammad itu bernama apa?",
+      "pertanyaanCerita": "Kitab suci Nabi Muhammad itu bernama apa?",
+      "pilihan": [
+        "Taurat",
+        "Zabur",
+        "Al-Qur'an"
+      ],
+      "jawabanBenar": 2,
+      "penjelasanSingkat": "Al-Qur'an adalah kitab suci yang diturunkan kepada Nabi Muhammad.",
+      "narasiPenutup": "Luar biasa! Al-Qur'an adalah kitab suci kita.",
+      "pujian": "Keren!",
+      "poinBintang": 10
+    },
+    {
+      "t": "t2",
+      "kategori": "rukun-iman",
+      "teksCerita": "Nur belajar tentang Nabi Muhammad yang berakhlak mulia dan menjadi teladan kita.",
+      "narasiBacakan": "Halo, Nur ingin bercerita! Nur belajar tentang Nabi Muhammad yang berakhlak mulia dan menjadi teladan kita. Menurutmu, Nabi Muhammad adalah rasul yang keberapa?",
+      "pertanyaanCerita": "Nabi Muhammad adalah rasul yang keberapa?",
+      "pilihan": [
+        "Pertama",
+        "Terakhir",
+        "Kedua"
+      ],
+      "jawabanBenar": 1,
+      "penjelasanSingkat": "Nabi Muhammad adalah rasul yang terakhir.",
+      "narasiPenutup": "Hebat! Nabi Muhammad adalah rasul terakhir yang diutus Allah.",
+      "pujian": "Mantap!",
+      "poinBintang": 10
+    },
+    {
+      "t": "t2",
+      "kategori": "rukun-iman",
+      "teksCerita": "Nur ingat bahwa suatu hari nanti semua manusia akan dibangkitkan dan diminta pertanggungjawaban atas amalnya.",
+      "narasiBacakan": "Dengarkan cerita Nur. Nur ingat bahwa suatu hari nanti semua manusia akan dibangkitkan dan diminta pertanggungjawaban atas amalnya. Menurutmu, hari itu disebut apa?",
+      "pertanyaanCerita": "Hari itu disebut apa?",
+      "pilihan": [
+        "Hari Akhir",
+        "Hari Raya",
+        "Hari Libur"
+      ],
+      "jawabanBenar": 0,
+      "penjelasanSingkat": "Hari itu disebut Hari Akhir.",
+      "narasiPenutup": "Pintar sekali! Hari Akhir adalah hari kebangkitan dan perhitungan amal.",
+      "pujian": "Pintar!",
+      "poinBintang": 10
+    },
+    {
+      "t": "t2",
+      "kategori": "rukun-iman",
+      "teksCerita": "Saat hujan turun dan Aisyah tidak jadi bermain, ia ingat semua terjadi atas ketentuan Allah, lalu ia tetap sabar.",
+      "narasiBacakan": "Yuk dengarkan cerita Aisyah. Saat hujan turun dan Aisyah tidak jadi bermain, ia ingat semua terjadi atas ketentuan Allah, lalu ia tetap sabar. Menurutmu, apa arti qada dan qadar?",
+      "pertanyaanCerita": "Apa arti qada dan qadar?",
+      "pilihan": [
+        "Semua terjadi dengan izin dan ketentuan Allah",
+        "Kita tidak perlu berusaha",
+        "Hari selalu cerah"
+      ],
+      "jawabanBenar": 0,
+      "penjelasanSingkat": "Qada dan qadar berarti semua terjadi atas ketentuan Allah.",
+      "narasiPenutup": "Bagus sekali! Kita tetap berusaha dan percaya pada ketentuan Allah.",
+      "pujian": "Bagus!",
+      "poinBintang": 10
+    }
+  ]
+}

@@ -628,3 +628,4 @@ body.lite{background-image:url("../art/bg-p-s.webp")!important}
 .qz-opts{display:grid;gap:10px;margin:8px 0 14px}
 .qz-opts .btn{width:100%;white-space:normal}
 .sp-credit{position:absolute;left:0;right:0;bottom:14px;margin:0;font-size:13px;color:#1f3d5c;background:rgba(255,255,255,.7);padding:4px 10px;text-align:center}
+.lockd{opacity:.7;filter:grayscale(.35)}
