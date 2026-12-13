@@ -591,3 +591,11 @@ body[data-v="par"] .ch i{background:linear-gradient(180deg,#6fb2ff,#2d6fcf);box-
 .st-lbl{font-size:.92em;color:#1f3d5c;margin-top:2px}
 .st-tile .bar{margin:8px 10px 0}
 @media (min-width:900px){.st-grid{grid-template-columns:repeat(4,1fr)}.st-panel .st-grid:last-child{grid-template-columns:repeat(3,1fr)}}
+
+/* Header dan tombol Profil bergambar */
+[hidden]{display:none!important}
+header.hart{display:block;padding:8px 10px 10px;background:none;box-shadow:none;border-radius:0}
+.hdwrap{position:relative;display:block;height:84px;aspect-ratio:640/158;max-width:100%;margin:0 auto}
+.hdimg{display:block;width:100%;height:100%}
+#hst{position:absolute;left:82%;top:30%;width:14%;height:35%;display:flex;align-items:center;justify-content:center;border-radius:999px;background:linear-gradient(#fffbe0,#ffe58a);color:#7a4a00;font-weight:700;font-size:clamp(11px,3.2vw,15px);white-space:nowrap;box-shadow:0 2px 0 #c9921b}
+.pfimg{display:block;width:min(300px,72%);height:auto;margin:6px 0 12px}
